@@ -9,3 +9,16 @@ para ver cual es el numero mas grande y cuantas veces se repite.
 
 ## Autor
 Hector Perea Angel un completo genio de la programacion en los tiempos que corren.
+
+```java 
+for (int i = 1; i < d.length; i++) { 
+
+	            if (d[i] > f) { 
+
+	                f = d[i]; 
+
+	            } 
+
+	        } 
+        ```  
+          
